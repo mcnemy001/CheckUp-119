@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894011887834",
+    "project_id": "checkup119-e3b37",
+    "storage_bucket": "checkup119-e3b37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894011887834:android:b653f689291dfa5d4595e3",
+        "android_client_info": {
+          "package_name": "com.azysmn.checkup119"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4XyoIOEIykUoy_7njtT6RfxljZ8qXij0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

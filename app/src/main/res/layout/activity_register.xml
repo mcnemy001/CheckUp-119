@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    tools:context=".ui.auth.RegisterActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Logo or App Name Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="60dp"
+            android:layout_marginBottom="40dp">
+
+            <TextView
+                android:id="@+id/tvAppName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CheckUp119"
+                android:fontFamily="@font/mulish_bold"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#00BCD4"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvCreateAccount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Buat Akun Baru"
+                android:fontFamily="@font/mulish_bold"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#454752"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvRegisterSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daftarkan diri Anda untuk memulai"
+                android:fontFamily="@font/mulish_regular"
+                android:textSize="14sp"
+                android:textColor="#757575"
+                android:gravity="center" />
+
+        </LinearLayout>
+
+        <!-- Register Form Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:elevation="4dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- Nama Lengkap Field -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:id="@+id/tvNamaLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_nama_lengkap"
+                        android:fontFamily="@font/mulish_medium"
+                        android:textSize="14sp"
+                        android:textColor="#454752"
+                        android:layout_alignParentStart="true" />
+
+                    <TextView
+                        android:id="@+id/tvNamaRequired"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/mulish_regular"
+                        android:text="@string/asterisk"
+                        android:textColor="#FF5722"
+                        android:textSize="14sp"
+                        android:layout_toEndOf="@id/tvNamaLabel"
+                        android:layout_alignTop="@id/tvNamaLabel"
+                        android:layout_marginStart="2dp" />
+
+                </RelativeLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilNamaLengkap"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp"
+                    app:boxStrokeWidth="1dp"
+                    app:boxStrokeColor="#E0E0E0"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:errorEnabled="true">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etNamaLengkap"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Masukkan nama lengkap"
+                        android:fontFamily="@font/mulish_regular"
+                        android:textSize="14sp"
+                        android:textColor="#333333"
+                        android:textColorHint="#BDBDBD"
+                        android:inputType="textPersonName|textCapWords"
+                        android:padding="16dp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <!-- Email Field -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:id="@+id/tvEmailLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_email"
+                        android:fontFamily="@font/mulish_medium"
+                        android:textSize="14sp"
+                        android:textColor="#454752"
+                        android:layout_alignParentStart="true" />
+
+                    <TextView
+                        android:id="@+id/tvEmailRequired"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/mulish_regular"
+                        android:text="@string/asterisk"
+                        android:textColor="#FF5722"
+                        android:textSize="14sp"
+                        android:layout_toEndOf="@id/tvEmailLabel"
+                        android:layout_alignTop="@id/tvEmailLabel"
+                        android:layout_marginStart="2dp" />
+
+                </RelativeLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp"
+                    app:boxStrokeWidth="1dp"
+                    app:boxStrokeColor="#E0E0E0"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:errorEnabled="true">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Masukkan email Anda"
+                        android:fontFamily="@font/mulish_regular"
+                        android:textSize="14sp"
+                        android:textColor="#333333"
+                        android:textColorHint="#BDBDBD"
+                        android:inputType="textEmailAddress"
+                        android:padding="16dp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <!-- Password Field -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:id="@+id/tvPasswordLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_password"
+                        android:fontFamily="@font/mulish_medium"
+                        android:textSize="14sp"
+                        android:textColor="#454752"
+                        android:layout_alignParentStart="true" />
+
+                    <TextView
+                        android:id="@+id/tvPasswordRequired"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/mulish_regular"
+                        android:text="@string/asterisk"
+                        android:textColor="#FF5722"
+                        android:textSize="14sp"
+                        android:layout_toEndOf="@id/tvPasswordLabel"
+                        android:layout_alignTop="@id/tvPasswordLabel"
+                        android:layout_marginStart="2dp" />
+                </RelativeLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp"
+                    app:boxStrokeWidth="1dp"
+                    app:boxStrokeColor="#E0E0E0"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:passwordToggleEnabled="true"
+                    app:errorEnabled="true">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Buat password Anda"
+                        android:fontFamily="@font/mulish_regular"
+                        android:textSize="14sp"
+                        android:textColor="#333333"
+                        android:textColorHint="#BDBDBD"
+                        android:inputType="textPassword"
+                        android:padding="16dp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <!-- Konformasi Password Field -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:id="@+id/tvConfirmPasswordLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_password_konfirmasi"
+                        android:fontFamily="@font/mulish_medium"
+                        android:textSize="14sp"
+                        android:textColor="#454752"
+                        android:layout_alignParentStart="true" />
+
+                    <TextView
+                        android:id="@+id/tvConfirmPasswordRequired"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/mulish_regular"
+                        android:text="@string/asterisk"
+                        android:textColor="#FF5722"
+                        android:textSize="14sp"
+                        android:layout_toEndOf="@id/tvConfirmPasswordLabel"
+                        android:layout_alignTop="@id/tvConfirmPasswordLabel"
+                        android:layout_marginStart="2dp" />
+                </RelativeLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilConfirmPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="32dp"
+                    app:boxStrokeWidth="1dp"
+                    app:boxStrokeColor="#E0E0E0"
+                    app:boxCornerRadiusTopStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:passwordToggleEnabled="true"
+                    app:errorEnabled="true">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etConfirmPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Konfirmasi password Anda"
+                        android:fontFamily="@font/mulish_regular"
+                        android:textSize="14sp"
+                        android:textColor="#333333"
+                        android:textColorHint="#BDBDBD"
+                        android:inputType="textPassword"
+                        android:padding="16dp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Register Button -->
+                <Button
+                    android:id="@+id/btnRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="Daftar Sekarang"
+                    android:fontFamily="@font/mulish_bold"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"
+                    android:background="@drawable/button_primary"
+                    app:backgroundTint="@null"
+                    android:elevation="4dp"
+                    android:stateListAnimator="@null" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Login Link -->
+        <TextView
+            android:id="@+id/tvGoToLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Sudah punya akun? Masuk di sini"
+            android:fontFamily="@font/mulish_regular"
+            android:textSize="14sp"
+            android:textColor="#00BCD4"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
+            android:padding="8dp" />
+
+
+    </LinearLayout>
+
+</ScrollView>

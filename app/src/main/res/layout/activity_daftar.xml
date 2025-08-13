@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    tools:context=".ui.daftar.DaftarActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header Section -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:paddingStart="16dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp"
+            android:elevation="2dp">
+
+            <!-- Back Button -->
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_back"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="4dp"
+                android:contentDescription="@string/imageDesc"
+                app:tint="#454752"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <!-- Page Title -->
+            <TextView
+                android:id="@+id/tvPageTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/title_daftar_check_up"
+                android:fontFamily="@font/mulish_bold"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#454752"
+                android:layout_marginStart="16dp"
+                app:layout_constraintStart_toEndOf="@id/btnBack"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Form Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@android:color/white"
+            android:layout_marginTop="8dp">
+
+            <!-- Nama Lengkap Field -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tvNamaLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_nama_lengkap"
+                    android:fontFamily="@font/mulish_medium"
+                    android:textSize="14sp"
+                    android:textColor="#454752"
+                    android:layout_alignParentStart="true" />
+
+                <TextView
+                    android:id="@+id/tvNamaRequired"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/mulish_regular"
+                    android:text="@string/asterisk"
+                    android:textColor="#FF5722"
+                    android:textSize="14sp"
+                    android:layout_toEndOf="@id/tvNamaLabel"
+                    android:layout_alignTop="@id/tvNamaLabel"
+                    android:layout_marginStart="2dp" />
+
+            </RelativeLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilNamaLengkap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:boxStrokeWidth="1dp"
+                app:boxStrokeColor="#E0E0E0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etNamaLengkap"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/hint_masukkan_nama_lengkap"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#333333"
+                    android:textColorHint="#BDBDBD"
+                    android:inputType="textPersonName|textCapWords"
+                    android:padding="16dp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Tanggal Lahir Field -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tvTanggalLahirLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_tanggal_lahir"
+                    android:fontFamily="@font/mulish_medium"
+                    android:textSize="14sp"
+                    android:textColor="#454752"
+                    android:layout_alignParentStart="true" />
+
+                <TextView
+                    android:id="@+id/tvTanggalLahirRequired"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/asterisk"
+                    android:textColor="#FF5722"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/mulish_regular"
+                    android:layout_toEndOf="@id/tvTanggalLahirLabel"
+                    android:layout_alignTop="@id/tvTanggalLahirLabel"
+                    android:layout_marginStart="2dp" />
+
+            </RelativeLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilTanggalLahir"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:boxStrokeWidth="1dp"
+                app:boxStrokeColor="#E0E0E0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp"
+                app:endIconMode="custom"
+                app:endIconDrawable="@drawable/ic_calendar_today">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTanggalLahir"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/hint_pilih_tanggal_lahir"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#333333"
+                    android:textColorHint="#BDBDBD"
+                    android:inputType="none"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:padding="16dp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Jenis Kelamin Field -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:id="@+id/tvJenisKelaminLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_jenis_kelamin"
+                    android:fontFamily="@font/mulish_medium"
+                    android:textSize="14sp"
+                    android:textColor="#454752"
+                    android:layout_alignParentStart="true" />
+
+                <TextView
+                    android:id="@+id/tvJenisKelaminRequired"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/asterisk"
+                    android:textColor="#FF5722"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/mulish_regular"
+                    android:layout_toEndOf="@id/tvJenisKelaminLabel"
+                    android:layout_alignTop="@id/tvJenisKelaminLabel"
+                    android:layout_marginStart="2dp" />
+
+            </RelativeLayout>
+
+            <RadioGroup
+                android:id="@+id/rgJenisKelamin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="20dp">
+
+                <RadioButton
+                    android:id="@+id/rbLakiLaki"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/radio_laki_laki"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#333333"
+                    android:layout_marginEnd="32dp"
+                    app:buttonTint="@color/radio_button_tint"
+                    android:checked="true" />
+
+                <RadioButton
+                    android:id="@+id/rbPerempuan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/radio_perempuan"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#333333"
+                    app:buttonTint="@color/radio_button_tint" />
+
+            </RadioGroup>
+
+            <!-- Pilih Tanggal Check-Up Field -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tvTanggalCheckUpLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_pilih_tanggal_check_up"
+                    android:fontFamily="@font/mulish_medium"
+                    android:textSize="14sp"
+                    android:textColor="#454752"
+                    android:layout_alignParentStart="true" />
+
+                <TextView
+                    android:id="@+id/tvTanggalCheckUpRequired"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/asterisk"
+                    android:textColor="#FF5722"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:layout_toEndOf="@id/tvTanggalCheckUpLabel"
+                    android:layout_alignTop="@id/tvTanggalCheckUpLabel"
+                    android:layout_marginStart="2dp" />
+
+            </RelativeLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilTanggalCheckUp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:boxStrokeWidth="1dp"
+                app:boxStrokeColor="#E0E0E0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp"
+                app:endIconMode="custom"
+                app:endIconDrawable="@drawable/ic_calendar_today">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTanggalCheckUp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/hint_pilih_tanggal_check_up"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#333333"
+                    android:textColorHint="#BDBDBD"
+                    android:inputType="none"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:padding="16dp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Pilih Waktu Section -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/tvPilihWaktuLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_pilih_waktu"
+                    android:fontFamily="@font/mulish_medium"
+                    android:textSize="14sp"
+                    android:textColor="#454752"
+                    android:layout_alignParentStart="true" />
+
+                <TextView
+                    android:id="@+id/tvPilihWaktuRequired"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/asterisk"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textColor="#FF5722"
+                    android:textSize="14sp"
+                    android:layout_toEndOf="@id/tvPilihWaktuLabel"
+                    android:layout_alignTop="@id/tvPilihWaktuLabel"
+                    android:layout_marginStart="2dp" />
+
+            </RelativeLayout>
+
+            <!-- Time Slots Grid -->
+            <GridLayout
+                android:id="@+id/glTimeSlots"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:rowCount="2"
+                android:alignmentMode="alignBounds"
+                android:layout_marginBottom="20dp">
+
+                <!-- Time Slot 09:30 -->
+                <TextView
+                    android:id="@+id/tvTime1000"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    android:text="@string/time_slot_1000"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#00B7B5"
+                    android:gravity="center"
+                    android:background="@drawable/time_slot_selected"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <!-- Time Slot 10:30 -->
+                <TextView
+                    android:id="@+id/tvTime1030"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    android:text="@string/time_slot_1030"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#00B7B5"
+                    android:gravity="center"
+                    android:background="@drawable/time_slot_available"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <!-- Time Slot 11:00 -->
+                <TextView
+                    android:id="@+id/tvTime1100"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    android:text="@string/time_slot_1100"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#00B7B5"
+                    android:gravity="center"
+                    android:background="@drawable/time_slot_available"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <!-- Time Slot 11:30 -->
+                <TextView
+                    android:id="@+id/tvTime1130"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    android:text="@string/time_slot_1130"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#00B7B5"
+                    android:gravity="center"
+                    android:background="@drawable/time_slot_available"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+                <!-- Time Slot 12:00 -->
+                <TextView
+                    android:id="@+id/tvTime1200"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    android:text="@string/time_slot_1200"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#00B7B5"
+                    android:gravity="center"
+                    android:background="@drawable/time_slot_available"
+                    android:clickable="false"
+                    android:focusable="false" />
+
+                <!-- Time Slot 12:30 -->
+                <TextView
+                    android:id="@+id/tvTime1230"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    android:text="@string/time_slot_1230"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#00B7B5"
+                    android:gravity="center"
+                    android:background="@drawable/time_slot_available"
+                    android:clickable="false"
+                    android:focusable="false" />
+
+            </GridLayout>
+
+            <!-- Catatan/Keluhan Field -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:id="@+id/tvCatatanLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_catatan"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#454752"
+                    android:layout_alignParentStart="true" />
+
+                <TextView
+                    android:id="@+id/tvCatatanRequired"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/asterisk"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textColor="#FF5722"
+                    android:textSize="14sp"
+                    android:layout_toEndOf="@id/tvCatatanLabel"
+                    android:layout_alignTop="@id/tvCatatanLabel"
+                    android:layout_marginStart="2dp" />
+
+            </RelativeLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilCatatan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                app:boxStrokeWidth="1dp"
+                app:boxStrokeColor="#E0E0E0"
+                app:boxCornerRadiusTopStart="8dp"
+                app:boxCornerRadiusTopEnd="8dp"
+                app:boxCornerRadiusBottomStart="8dp"
+                app:boxCornerRadiusBottomEnd="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etCatatan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/hint_tuliskan_keluhan"
+                    android:fontFamily="@font/mulish_regular"
+                    android:textSize="14sp"
+                    android:textColor="#333333"
+                    android:textColorHint="#BDBDBD"
+                    android:inputType="textMultiLine"
+                    android:lines="4"
+                    android:minLines="4"
+                    android:maxLines="6"
+                    android:gravity="top|start"
+                    android:padding="16dp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Daftar Sekarang Button -->
+            <Button
+                android:id="@+id/btnDaftarSekarang"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="@string/button_daftar_sekarang"
+                android:fontFamily="@font/mulish_bold"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:background="@drawable/button_primary_selector"
+                app:backgroundTint="@null"
+                android:elevation="4dp"
+                android:stateListAnimator="@null"
+                android:layout_marginBottom="20dp" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</ScrollView>

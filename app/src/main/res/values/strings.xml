@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">CheckUp119</string>
+
+    <string name="asterisk">*</string>
+    <string name="text_dash">-</string>
+    <string name="patient_name_placeholder">Arsya Adhitama</string>
+
+    <string name="welcoming_text_form">Selamat Datang di CheckUp119</string>
+    <string name="keterangan_form">Untuk melanjutkan, silakan masukkan nama Anda</string>
+    <string name="label_masukan_nama">Masukkan Nama Anda:</string>
+    <string name="hint_masukan_name">Contoh : Rudi</string>
+    <string name="name_app_form">CheckUp119 - Layanan Kesehatan Terpercaya</string>
+    <string name="button_simpan_masuk">Simpan dan Masuk</string>
+
+    <string name="greeting_user">Selamat Datang 👋, Arsya</string>
+    <string name="banner_text">"Ayo jadwalkan medical check-up gratismu!"</string>
+    <string name="title_layanan">Layanan</string>
+    <string name="service_daftar_check_up">Daftar Check-Up</string>
+    <string name="service_jadwal_saya">Jadwal Saya</string>
+    <string name="service_hasil_check_up">Hasil Check-Up</string>
+    <string name="service_pengingat">Pengingat</string>
+
+    <string name="title_daftar_check_up">Daftar Check-Up</string>
+    <string name="label_nama_lengkap">Nama Lengkap</string>
+    <string name="hint_masukkan_nama_lengkap">Masukkan nama lengkap Anda</string>
+    <string name="label_tanggal_lahir">Tanggal Lahir</string>
+    <string name="hint_pilih_tanggal_lahir">Pilih tanggal lahir Anda</string>
+    <string name="label_jenis_kelamin">Jenis Kelamin</string>
+    <string name="radio_laki_laki">Laki-laki</string>
+    <string name="radio_perempuan">Perempuan</string>
+    <string name="label_pilih_tanggal_check_up">Pilih Tanggal Check-Up</string>
+    <string name="hint_pilih_tanggal_check_up">Pilih tanggal check-up Anda</string>
+    <string name="label_pilih_waktu">Pilih Waktu</string>
+    <string name="label_catatan_keluhan">Catatan/Keluhan</string>
+    <string name="hint_tuliskan_keluhan">Tuliskan keluhan yang Anda alami</string>
+    <string name="button_daftar_sekarang">DAFTAR SEKARANG</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_password_konfirmasi">Konfirmasi Password</string>
+
+
+    <string name="time_slot_1000">10:00</string>
+    <string name="time_slot_1030">10:30</string>
+    <string name="time_slot_1100">11:00</string>
+    <string name="time_slot_1130">11:30</string>
+    <string name="time_slot_1200">12:00</string>
+    <string name="time_slot_1230">12:30</string>
+
+    <string name="title_jadwal_saya">Jadwal Saya</string>
+    <string name="section_title_daftar_jadwal">Daftar Jadwal Check-Up Anda</string>
+    <string name="date_placeholder_juli">20 Juli 2025</string>
+    <string name="time_placeholder_1000">10:00 WIB</string>
+    <string name="status_selesai">Selesai</string>
+    <string name="status_menunggu">Menunggu</string>
+    <string name="status_dibatalkan">Dibatalkan</string>
+    <string name="empty_state_title_jadwal">Belum ada jadwal check-up</string>
+    <string name="empty_state_subtitle_jadwal">Daftarkan diri Anda untuk check-up pertama</string>
+
+    <string name="title_hasil_check_up">Hasil Check-Up</string>
+    <string name="section_title_daftar_hasil">Daftar Hasil Check-Up Anda</string>
+    <string name="test_result_placeholder">Sehat / Tekanan Darah Rendah</string>
+    <string name="pdf_name_placeholder">hasil_mcu_20Juli2025.pdf</string>
+    <string name="button_lihat_hasil">LIHAT HASIL</string>
+    <string name="date_placeholder_agustus">12 Agustus 2025</string>
+    <string name="status_belum_tersedia">Belum tersedia</string>
+    <string name="button_belum_bisa_dibuka">BELUM BISA DIBUKA</string>
+    <string name="empty_state_title_hasil">Belum ada hasil check-up</string>
+    <string name="empty_state_subtitle_hasil">Hasil check-up akan muncul setelah pemeriksaan selesai</string>
+
+    <string name="status_aktif">Aktif</string>
+    <string name="reminder_date_placeholder">12 Agustus 2025</string>
+    <string name="reminder_time_placeholder">09:00 WIB</string>
+    <string name="button_ubah_tanggal">Ubah Tanggal</string>
+    <string name="button_nonaktifkan">Nonaktifkan</string>
+    <string name="label_catatan">Catatan:</string>
+    <string name="reminder_note">Anda Akan Mendapat Notifikasi Setahun Sekali Untuk Mengingatkan Check-Up Berkala.</string>
+
+    <string name="imageDesc"> image description</string>
+
+</resources>
